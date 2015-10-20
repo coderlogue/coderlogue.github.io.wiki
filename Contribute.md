@@ -2,7 +2,7 @@ Welcome to the coderlogue.github.io wiki!<br/>
 Coder Logue a blog for developers is built using Jekyll and every post we create is a markdown file. <br/>
 Here are the docs to know more about Jekyll and to install Jekyll in your Desktop/Laptop:
 [Installing Jekyll in windows](http://yizeng.me/2013/05/10/setup-jekyll-on-windows/) <br/>
-[Installing Jekyll in mac](http://treehouse.github.io/installation-guides/mac/jekyll-mac.html)
+[Installing Jekyll in mac](http://treehouse.github.io/installation-guides/mac/jekyll-mac.html) <br/>
 
 Installing Jekyll in Desktop/Laptop  help you to make changes in your local copy of the repository before pushing it to you remote repository.<br/>
 
@@ -14,14 +14,15 @@ You can even contribute directly from the your forked copy of Coder Logue reposi
 * To create a new post, all you need to do is create a new file in the _posts directory.
    Jekyll requires blog post files to be named according to the following format: <br/>
                           YEAR-MONTH-DAY-title.MARKUP <br/>
-EX:2015-08-12-new-post-on-webworkers.md
 
-* The front matter must be the first thing in the file and must take the form of valid YAML set between triple-  dashed lines. Here is a basic example:
+ex:2015-08-12-new-post-on-webworkers.md
+
+* The front matter must be the first thing in the file and must take the form of valid YAML set between triple-  dashed lines. Here is a basic example:<br/>
         ---
         layout: post
         title: A decade for the Web
-        ---
-Between these triple-dashed lines, you can set predefined variables or even create custom ones of your own
+        --- <br/>
+Between these triple-dashed lines, you can set predefined variables or even create custom ones of your own 
 
 * Front Matter is followed by the content for the posts. Checkout other posts that are published for further reference.
 
@@ -39,12 +40,12 @@ Between these triple-dashed lines, you can set predefined variables or even crea
   git pull origin master (This is optional but recommended not to encounter the problems) <br/>
   git push origin master <br/> 
    
-  3.Checkout the changes in your copy of repository in GitHub and create the pull requests with the description explaining the changes you made.
+  3. Checkout the changes in your copy of repository in GitHub and create the pull requests with the description explaining the changes you made.
 
-   4.That's it you are done. These are verified and then merged to the central repository.  
+   4. That's it you are done. These are verified and then merged to the central repository.  
 
 ## Note:
- Read out all the messages after each git command to know what you are doing. Origin can be replaced by anyname. 
+ Read out all the messages after each git command to know what you are doing. Origin can be replaced by anyname. <br/>
 
 ## More References to Git, Jekyll & Markdown:
 [Git Commands Explanantion](https://www.atlassian.com/git/tutorials/setting-up-a-repository) <br/>
