@@ -26,9 +26,9 @@ Between these triple-dashed lines, you can set predefined variables or even crea
 * Front Matter is followed by the content for the posts. Checkout other posts that are published for further reference.
 
 * Once you are done with the post. Follow these steps:
- 1. Open Git Bash (Git Command Prompt) in root folder.(Easiest way to do this is go to the root folder right-click and select Git Bash)
+  1. Open Git Bash (Git Command Prompt) in root folder.(Easiest way to do this is go to the root folder right-click and select Git Bash)
 
- 2. Here are the Git commands to push your post to your Repository.
+  2. Here are the Git commands to push your post to your Repository.
   git init <br/>
   git status <br/>
   git add * <br/>
@@ -36,11 +36,11 @@ Between these triple-dashed lines, you can set predefined variables or even crea
   git checkout -m "commit message" <br/>
   git remote add origin "https://github.com/username/coderlogue.github.io.git" <br/>
   git pull origin master (This is optional but recommended not to encounter the problems) <br/>
-  git push origin master <br/>      
-
+  git push origin master <br/> 
+   
   3.Checkout the changes in your copy of repository in GitHub and create the pull requests with the description explaining the changes you made.
 
-  4.That's it you are done. These are verified and then merged to the central repository.  
+   4.That's it you are done. These are verified and then merged to the central repository.  
 
 ## Note:
  Read out all the messages after each git command to know what you are doing. Origin can be replaced by anyname. 
