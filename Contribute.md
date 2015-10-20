@@ -1,5 +1,5 @@
 Welcome to the coderlogue.github.io wiki!<br/>
-Coder Logue a blog for developers is built using Jekyll and every post we create is a markdown file. <br/>
+Coder Logue a blog for developers is built using Jekyll and every post we create is a markdown file. <br/><br/>
 Here are the docs to know more about Jekyll and to install Jekyll in your Desktop/Laptop:
 [Installing Jekyll in windows](http://yizeng.me/2013/05/10/setup-jekyll-on-windows/) <br/>
 [Installing Jekyll in mac](http://treehouse.github.io/installation-guides/mac/jekyll-mac.html) <br/>
@@ -7,7 +7,7 @@ Here are the docs to know more about Jekyll and to install Jekyll in your Deskto
 Installing Jekyll in Desktop/Laptop  help you to make changes in your local copy of the repository before pushing it to you remote repository.<br/>
 
 Writing posts in Jekyll is quite simple.  (Assuming you have successfully Installed Jekyll)[optional]
-You can even contribute directly from the your forked copy of Coder Logue repository in your GitHub too.<br/> We recommend to install Jekyll as you can check out the layout, alignments and other changes and to get more familiar with the Jekyll. <br/>
+You can even contribute directly from the your forked copy of Coder Logue repository in your GitHub too.<br/> <br/> We recommend to install Jekyll as you can check out the layout, alignments and other changes and to get more familiar with the Jekyll. <br/>
 
 ## Here are the Steps to contribute your post to Coder Logue:
 * Fork the Repository. Then clone the repository to your Desktop/Laptop to make changes.
