@@ -1,4 +1,4 @@
-Welcome to the ## coderlogue.github.io wiki!
+Welcome to the coderlogue.github.io wiki!
 Coder Logue a blog for developers is built using Jekyll and every post we create is a markdown file.
 Here are the docs to know more about Jekyll and to install Jekyll in your Desktop/Laptop:
 [Installing Jekyll in windows](http://yizeng.me/2013/05/10/setup-jekyll-on-windows/)
@@ -26,25 +26,26 @@ Between these triple-dashed lines, you can set predefined variables or even crea
 * Front Matter is followed by the content for the posts. Checkout other posts that are published for further reference.
 
 * Once you are done with the post. Follow these steps:
-1. Open Git Bash (Git Command Prompt) in root folder.(Easiest way to do this is go to the root folder right-click and select Git Bash)
+ 1. Open Git Bash (Git Command Prompt) in root folder.(Easiest way to do this is go to the root folder right-click and select Git Bash)
 
-2. Here are the Git commands to push your post to your Repository.
-  git init
-  git status
-  git add *
-  git status
-  git checkout -m "commit message"
-  git remote add origin "https://github.com/username/coderlogue.github.io.git"
-  git pull origin master (This is optional but recommended not to encounter the problems)
-  git push origin master
+ 2. Here are the Git commands to push your post to your Repository.
+  git init <br/>
+  git status <br/>
+  git add * <br/>
+  git status <br/>
+  git checkout -m "commit message" <br/>
+  git remote add origin "https://github.com/username/coderlogue.github.io.git" <br/>
+  git pull origin master (This is optional but recommended not to encounter the problems) <br/>
+  git push origin master <br/>
 
-Note: Read out all the messages after each git command to know what you are doing. Origin can be replaced by anyname.       
+## Note:
+ Read out all the messages after each git command to know what you are doing. Origin can be replaced by anyname.       
 
-3.Checkout the changes in your copy of repository in GitHub and create the pull requests with the description explaining the changes you made.
+ 3.Checkout the changes in your copy of repository in GitHub and create the pull requests with the description explaining the changes you made.
 
-4. That's it you are done. These are verified and then merged to the central repository.  
+ 4.That's it you are done. These are verified and then merged to the central repository.  
 
-More References to Git, Jekyll & Markdown:
+## More References to Git, Jekyll & Markdown:
 [Git Commands Explanantion](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
 [Trick to upload Images in Github](http://solutionoptimist.com/2013/12/28/awesome-github-tricks/)
 [MarkDown Syntax Guide](http://sourceforge.net/p/jekyllc/bugs/markdown_syntax)
