@@ -14,13 +14,13 @@ You can even contribute directly from the your forked copy of Coder Logue reposi
 * To create a new post, all you need to do is create a new file in the _posts directory.
    Jekyll requires blog post files to be named according to the following format: <br/>
                           YEAR-MONTH-DAY-title.MARKUP <br/>
-
+<br/>
 ex:2015-08-12-new-post-on-webworkers.md
 
 * The front matter must be the first thing in the file and must take the form of valid YAML set between triple-  dashed lines. Here is a basic example:<br/>
-        ---
-        layout: post
-        title: A decade for the Web
+        --- <br/>
+        layout: post <br/>
+        title: A decade for the Web <br/>
         --- <br/>
 Between these triple-dashed lines, you can set predefined variables or even create custom ones of your own 
 
