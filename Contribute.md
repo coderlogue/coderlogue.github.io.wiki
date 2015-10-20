@@ -38,9 +38,9 @@ Between these triple-dashed lines, you can set predefined variables or even crea
   git pull origin master (This is optional but recommended not to encounter the problems) <br/>
   git push origin master <br/>      
 
- 3.Checkout the changes in your copy of repository in GitHub and create the pull requests with the description explaining the changes you made.
+  3.Checkout the changes in your copy of repository in GitHub and create the pull requests with the description explaining the changes you made.
 
- 4.That's it you are done. These are verified and then merged to the central repository.  
+  4.That's it you are done. These are verified and then merged to the central repository.  
 
 ## Note:
  Read out all the messages after each git command to know what you are doing. Origin can be replaced by anyname. 
