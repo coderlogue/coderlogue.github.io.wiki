@@ -1,4 +1,4 @@
-Welcome to the coderlogue.github.io wiki!
+Welcome to the coderlogue.github.io wiki!<br/>
 Coder Logue a blog for developers is built using Jekyll and every post we create is a markdown file.
 Here are the docs to know more about Jekyll and to install Jekyll in your Desktop/Laptop:
 [Installing Jekyll in windows](http://yizeng.me/2013/05/10/setup-jekyll-on-windows/)
@@ -36,14 +36,14 @@ Between these triple-dashed lines, you can set predefined variables or even crea
   git checkout -m "commit message" <br/>
   git remote add origin "https://github.com/username/coderlogue.github.io.git" <br/>
   git pull origin master (This is optional but recommended not to encounter the problems) <br/>
-  git push origin master <br/>
-
-## Note:
- Read out all the messages after each git command to know what you are doing. Origin can be replaced by anyname.       
+  git push origin master <br/>      
 
  3.Checkout the changes in your copy of repository in GitHub and create the pull requests with the description explaining the changes you made.
 
  4.That's it you are done. These are verified and then merged to the central repository.  
+
+## Note:
+ Read out all the messages after each git command to know what you are doing. Origin can be replaced by anyname. 
 
 ## More References to Git, Jekyll & Markdown:
 [Git Commands Explanantion](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
