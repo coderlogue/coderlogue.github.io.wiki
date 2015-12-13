@@ -1,6 +1,6 @@
 Welcome to the coderlogue.github.io wiki!<br/>
 Coder Logue a blog for developers is built using Jekyll and every post we create is a markdown file. <br/><br/>
-Here are the docs to know more about Jekyll and to install Jekyll in your Desktop/Laptop:
+Here are the docs to know more about Jekyll and to install Jekyll in your Desktop/Laptop:<br/>
 [Installing Jekyll in windows](http://yizeng.me/2013/05/10/setup-jekyll-on-windows/) <br/>
 [Installing Jekyll in mac](http://treehouse.github.io/installation-guides/mac/jekyll-mac.html) <br/>
 
